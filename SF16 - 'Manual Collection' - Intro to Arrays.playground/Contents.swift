@@ -26,17 +26,109 @@ import Foundation
 class ParkingLot {
     var cashCollected = 0.0
     var parkingSpace1 = ""
+    var parkingSpace2 = ""
+    var parkingSpace3 = ""
+    var parkingSpace4 = ""
+    var parkingSpace5 = ""
+    var parkingSpace6 = ""
+    var parkingSpace7 = ""
+    var parkingSpace8 = ""
+    var parkingSpace9 = ""
+    var parkingSpace10 = ""
+    var parkingSpace11 = ""
+    var parkingSpace12 = ""
+    var parkingSpace13 = ""
+    var parkingSpace14 = ""
+    var parkingSpace15 = ""
+    var parkingSpace16 = ""
+    var parkingSpace17 = ""
+    var parkingSpace18 = ""
+    var parkingSpace19 = ""
+    var parkingSpace20 = ""
     
-    func parkCar(_ carType: String) {
-        parkingSpace1 = carType
+    
+    func parkCar(parkingSpace: Int, carType: String) {
+        switch parkingSpace {
+        case 1: parkingSpace1 = carType
+        case 2: parkingSpace2 = carType
+        case 3: parkingSpace3 = carType
+        case 4: parkingSpace4 = carType
+        case 5: parkingSpace5 = carType
+        case 6: parkingSpace6 = carType
+        case 7: parkingSpace7 = carType
+        case 8: parkingSpace8 = carType
+        case 9: parkingSpace9 = carType
+        case 10: parkingSpace10 = carType
+        case 11: parkingSpace11 = carType
+        case 12: parkingSpace12 = carType
+        case 13: parkingSpace13 = carType
+        case 14: parkingSpace14 = carType
+        case 15: parkingSpace15 = carType
+        case 16: parkingSpace16 = carType
+        case 17: parkingSpace17 = carType
+        case 18: parkingSpace18 = carType
+        case 19: parkingSpace19 = carType
+        case 20: parkingSpace20 = carType
+        default: break
+        }
     }
     
-    func towCar() {
-        parkingSpace1 = ""
+    func towCar(parkingSpace: Int) {
+        switch parkingSpace {
+        case 1: parkingSpace1 = ""
+        case 2: parkingSpace2 = ""
+        case 3: parkingSpace3 = ""
+        case 4: parkingSpace4 = ""
+        case 5: parkingSpace5 = ""
+        case 6: parkingSpace6 = ""
+        case 7: parkingSpace7 = ""
+        case 8: parkingSpace8 = ""
+        case 9: parkingSpace9 = ""
+        case 10: parkingSpace10 = ""
+        case 11: parkingSpace11 = ""
+        case 12: parkingSpace12 = ""
+        case 13: parkingSpace13 = ""
+        case 14: parkingSpace14 = ""
+        case 15: parkingSpace15 = ""
+        case 16: parkingSpace16 = ""
+        case 17: parkingSpace17 = ""
+        case 18: parkingSpace18 = ""
+        case 19: parkingSpace19 = ""
+        case 20: parkingSpace20 = ""
+        default: break
+        }
+    }
+    func giveTicket(parkingSpace: Int) {
+        switch parkingSpace {
+        case 1: parkingSpace1 += "-Ticketed"
+        case 2: parkingSpace2 += "-Ticketed"
+        case 3: parkingSpace3 += "-Ticketed"
+        case 4: parkingSpace4 += "-Ticketed"
+        case 5: parkingSpace5 += "-Ticketed"
+        case 6: parkingSpace6 += "-Ticketed"
+        case 7: parkingSpace7 += "-Ticketed"
+        case 8: parkingSpace8 += "-Ticketed"
+        case 9: parkingSpace9 += "-Ticketed"
+        case 10: parkingSpace10 += "-Ticketed"
+        case 11: parkingSpace11 += "-Ticketed"
+        case 12: parkingSpace12 += "-Ticketed"
+        case 13: parkingSpace13 += "-Ticketed"
+        case 14: parkingSpace14 += "-Ticketed"
+        case 15: parkingSpace15 += "-Ticketed"
+        case 16: parkingSpace16 += "-Ticketed"
+        case 17: parkingSpace17 += "-Ticketed"
+        case 18: parkingSpace18 += "-Ticketed"
+        case 19: parkingSpace19 += "-Ticketed"
+        case 20: parkingSpace20 += "-Ticketed"
+        default: break
+        }
+    }
+    func collectFee(parkingSpace: Int) {
+        
     }
 }
 
 var parkingLot = ParkingLot()
     
-parkingLot.parkCar("Ford Pinto")
+parkingLot.parkCar(parkingSpace: 10, carType: "Ford Pinto")
 

@@ -22,3 +22,14 @@
     //  Create a variable with an initial value, unlike the ones above.
 
 import Foundation
+
+var name: String
+var age: Int
+
+name = "Miles"
+age = 17
+
+let pi = 3.14
+var animal = "horse"
+
+

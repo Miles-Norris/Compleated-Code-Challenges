@@ -19,3 +19,28 @@
 
 import Foundation
 
+print(convertToDollars(65.66))
+print(convertToDollars(62))
+print(convertToDollars(198.0))
+print(convertToYen(89.00))
+
+func convertToDollars(_ input: Float) -> String {
+    let numberToString = String(input)
+    let numberToInt = Int(input)
+    let IntToString = String(numberToInt)
+    
+    if numberToString.count == IntToString.count {
+        return "$\(input)00"
+    } else if numberToString.count == IntToString.count + 2 {
+        return "$\(input)0"
+    } else if numberToString.count == IntToString.count + 3 {
+        return "$\(input)"
+    } else {
+        return "Too many decimals"
+    }
+}
+
+func convertToYen(_ input: Float) -> String {
+    let yen = Int(input * 158.28)
+    return "¥\(yen)"
+}

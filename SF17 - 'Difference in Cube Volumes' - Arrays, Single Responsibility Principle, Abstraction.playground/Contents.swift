@@ -18,6 +18,31 @@
 
 import Foundation
 
+if let volumeDifference1 = differenceInVolumes(cube1: [9,5,5], cube2: [8,5,4]) {
+    print(volumeDifference1)
+}
+if let volumeDifference2 = differenceInVolumes(cube1: [6,3,4], cube2: [6,5]) {
+    print(volumeDifference2)
+}
+if let volumeDifference3 = differenceInVolumes(cube1: [8,9,7], cube2: [8,9,7]) {
+    print(volumeDifference3)
+}
+
 func differenceInVolumes(cube1: [Int], cube2: [Int]) -> Int? {
-    return nil
+    if cube1.count < 3 || cube1.count > 3 || cube2.count < 3 || cube2.count > 3 {
+        return nil
+    }
+    if cube1[0] < 1 || cube1[1] < 1 || cube1[2] < 1 || cube2[0] < 1 || cube2[1] < 1 || cube2[2] < 1{
+        return nil
+    }
+    let cube1Volume = cube1[0] * cube1[1] * cube1[2]
+    let cube2Volume = cube2[0] * cube2[1] * cube2[2]
+    
+    if cube1Volume > cube2Volume {
+        return cube1Volume - cube2Volume
+    } else if cube2Volume > cube1Volume {
+        return cube2Volume - cube1Volume
+    } else {
+        return 0
+    }
 }

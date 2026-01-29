@@ -8,14 +8,38 @@ import Foundation
 
 //  1) Create a Person class
     //  Include a name, age, weight, and favoriteColor properties
-
+class Person {
+    var name: String
+    var age: Int
+    var weight: Int
+    var favoriteColor: String
+    
+    init(name: String, age: Int, weight: Int, favoriteColor: String) {
+        self.name = name
+        self.age = age
+        self.weight = weight
+        self.favoriteColor = favoriteColor
+    }
+}
 
 //  2) Create a Student class
     //  This class inherits from Person.
     //  A student also has a currentClass, a grade, and a gpa property
-
+class Student: Person {
+    var currentClass: String
+    var grade: String
+    var gpa : Double
+    
+    init(currentClass: String, grade: String, gpa: Double, name: String, age: Int, weight: Int, favoriteColor: String) {
+        self.currentClass = currentClass
+        self.grade = grade
+        self.gpa = gpa
+        super.init(name: name, age: age, weight: weight, favoriteColor: favoriteColor)
+    }
+}
 
 //  ⌺ Black Diamond Challenge:
     //  Create a third class called Teacher.
     //  Include a reasonable set of properties.
     //  Write a function that can take either a student or a teacher and print their age.
+

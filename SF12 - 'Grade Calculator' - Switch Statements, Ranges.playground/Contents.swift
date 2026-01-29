@@ -24,7 +24,41 @@
 
 import Foundation
 
+print(getGrade(78, 99, 54))
+
+
+
 func getGrade(_ s1: Int, _ s2: Int, _ s3: Int) -> String {
   // Code here
-  return ""
+    let gradeAverage = (s1 + s2 + s3) / 3
+    
+    switch gradeAverage {
+    case 94...100:
+        return "A"
+    case 90...93:
+        return "A-"
+    case 87...89:
+        return "B+"
+    case 83...86:
+        return "B"
+    case 80...82:
+        return "B-"
+    case 77...79:
+        return "C+"
+    case 73...76:
+        return "C"
+    case 70...72:
+        return "C-"
+    case 67...69:
+        return "D+"
+    case 63...66:
+        return "D"
+    case 60...62:
+        return "D-"
+    case 0...60:
+        return "F"
+    default:
+        return "Invalid Grade"
+    }
+ 
 }

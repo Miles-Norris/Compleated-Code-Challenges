@@ -20,3 +20,17 @@
     //  If the sides do not form a valid triangle, return an appropriate error message.
 
 import Foundation
+
+print(areaOfTriangle(a: 4, b: 13, c: 15))
+print(areaOfTriangle(a: 4, b: 4, c: 12))
+
+func areaOfTriangle(a: Double, b: Double, c: Double) -> String {
+    let s = (a + b + c) / 2
+    let area = (s * (s - a) * (s - b) * (s - c)).squareRoot()
+    let formattedArea = String(format: "%.2f", area)
+    
+    if !(a + b > c) || !(a + c > b) || !(b + c > a) {
+        return "Not a valid triangle."
+    }
+    return formattedArea
+}

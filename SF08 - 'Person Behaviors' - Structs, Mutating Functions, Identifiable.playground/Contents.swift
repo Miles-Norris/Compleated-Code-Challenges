@@ -8,6 +8,35 @@
             //  greeting: Print "Hello, my name is <name>, and I am <age> years old."
             //  birthday: Increase age by one
             //  growUp: Increase height by 0.1
+struct Person {
+    let name: String
+    var age: Int
+    var height: Double {
+        didSet {
+           calculateBMI()
+        }
+    }
+    var weight: Double {
+        didSet {
+           calculateBMI()
+        }
+    }
+    var bodyMassIndex: Double = 0
+    
+    
+    func greeting() {
+        print("Hello, my name is \(name), and I am \(age) years old.")
+    }
+    mutating func birthday() {
+        age += 1
+    }
+    mutating func growUp() {
+        height += 0.1
+    }
+    mutating func calculateBMI() {
+        bodyMassIndex = weight / (height * height)
+    }
+}
 
 //  ⌺ Black Diamond Challenge:
     //  Add a variable called bodyMassIndex. Set its initial value to 0. Assuming height is in meters and weight is in kilograms, compute the bodyMassIndex property any time height and weight change.

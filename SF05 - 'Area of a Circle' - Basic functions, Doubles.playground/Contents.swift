@@ -11,6 +11,12 @@
 
 //  ⌺ Black Diamond Challenge:
     //  Find out how to get the exact value of pi in Swift and change your code to use it.
-
+ 
 import Foundation
 
+func findArea(radius: Int) -> Double {
+    let pi = Double.pi
+    return (Double(radius) * Double(radius)) * pi
+}
+
+print(findArea(radius: 9))

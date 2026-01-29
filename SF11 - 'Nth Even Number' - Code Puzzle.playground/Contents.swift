@@ -17,3 +17,36 @@
     //  Add a boolean parameter called "even". If true, return the nth even number; if false, return the nth odd number.
 
 import Foundation
+
+print(nthEvenOrOddNumber(n: 1298734))
+
+func nthEvenOrOddNumber(n: Int) -> Int {
+    var evenNumberCount = 0
+    var oddNumberCount = 0
+    var numbers = 0
+    var isNumberEven = n % 2 == 0
+    
+    if isNumberEven == true {
+        while evenNumberCount < n {
+            if numbers == 0 || numbers % 2 == 0 {
+                evenNumberCount += 1
+                if evenNumberCount == n {
+                    break
+                }
+            }
+            numbers += 1
+        }
+    } else {
+        while oddNumberCount < n {
+            if numbers % 2 != 0 {
+                oddNumberCount += 1
+                if oddNumberCount == n {
+                    break
+                }
+            }
+            numbers += 1
+        }
+    }
+   
+    return numbers
+}

@@ -20,3 +20,19 @@
     //  Create a function in the struct called "scale" have it take an Int as a parameter. Multiply each side of the rectangle by the parameter to "scale up" the rectangle. This function does not return anything.
 
 import Foundation
+
+struct Rectangle {
+    var sideA: Int
+    var sideB: Int
+    
+    func calculateArea() -> Int {
+        return sideA * sideB
+    }
+    func calculatePerimeter() -> Int {
+        return sideA + sideA + sideB + sideB
+    }
+    mutating func scale(_ scaledBy: Int) {
+        sideA *= scaledBy
+        sideB *= scaledBy
+    }
+}
